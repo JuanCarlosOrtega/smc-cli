@@ -10,7 +10,8 @@ FRAMEWORKS   := IOKit
 INCLUDE_DIRS := /usr/local/include
 DIRS         := /usr/local/lib
 
-OPTIMIZATION := -O3
+OPTIMIZATION := -O3 -Wno-implicit-function-declaration -Wno-deprecated-declarations
+
 include config.mk
 
 STD  := -std=c99 -pedantic

@@ -9,5 +9,5 @@ LIBPREFIX = $(PREFIX)/lib/smc-command
 # Compiler and linker based on OS
 UNAME_S := $(shell uname -s)
 ifeq ($(UNAME_S),Darwin)
-	CC = gcc-9
+	CC = clang
 endif
